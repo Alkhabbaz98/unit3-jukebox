@@ -8,7 +8,7 @@ const trackSchema = new Schema({
     },
 
     artist: {
-        type: Number,
+        type: String,
         required: true,
     }
 
